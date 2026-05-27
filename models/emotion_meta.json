@@ -1,0 +1,29 @@
+{
+  "emotion_folders": [
+    "anger",
+    "disgust",
+    "fear",
+    "happiness",
+    "sadness",
+    "surprise",
+    "neutral"
+  ],
+  "emotion_labels_cn": [
+    "鎰ゆ€?",
+    "鍘屾伓",
+    "鎭愭儳",
+    "楂樺叴",
+    "鎮蹭激",
+    "鎯婅",
+    "涓€?"
+  ],
+  "label_remap": {
+    "0": 0,
+    "1": 1,
+    "2": 2,
+    "3": 3,
+    "4": 6,
+    "5": 4,
+    "6": 5
+  }
+}

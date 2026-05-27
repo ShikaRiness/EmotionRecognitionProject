@@ -1,0 +1,33 @@
+# Python cache and local environments
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# IDE and OS files
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
+
+# Local app/runtime state
+src/.gradio/
+
+# Datasets and generated artifacts
+data/
+fer2013.csv
+src/fer2013.csv
+*.html
+*.png
+*.jpg
+*.jpeg
+*.txt
+
+# Keep required model assets under version control
+!models/
+!models/emotion_meta.json
+!models/emotion_model.pth
